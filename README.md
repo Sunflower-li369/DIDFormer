@@ -1,7 +1,7 @@
 # [DFAFomrer: Dual Feature Aggregation Transformer for Medical Image Segmentation]
 
 
-![Our DIDFormer](./model.jpg)
+![Our DIDFormer](./framework.jpg)
 
 ## Updates
 

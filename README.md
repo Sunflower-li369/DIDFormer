@@ -1,4 +1,4 @@
-# [DFAFomrer: Dual Feature Aggregation Transformer for Medical Image Segmentation]
+# [DIDFormer: Unlocking differential attention inspired dual feature representations for multi-organ segmentation]
 
 
 ![Our DIDFormer](./framework.jpg)
